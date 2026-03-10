@@ -1,5 +1,5 @@
 # Analisis-evasion-de-clientes-parte2
-En es cedigo se muestra el analisis de evasion de clientes usando mchine learning.
+En este reposotiorio se muestran los datos en un archivo .csv y el scriptt de analisis de datos.
 # 📡 TelecomX – Predicción de Cancelación de Clientes (Churn)
 
 **Objetivo:** Construir y evaluar modelos de Machine Learning para predecir qué clientes tienen mayor probabilidad de cancelar el servicio.
@@ -20,8 +20,8 @@ En es cedigo se muestra el analisis de evasion de clientes usando mchine learnin
 | 11 | Importancia de variables |
 
 
-##  Normalización / Estandarización
-
+## Normalización / Estandarización
+se analizan y normalizan los datos para iniciar 
 | Modelo | Requiere normalización | Razón |
 |--------|----------------------|-------|
 | Regresión Logística | ✅ Sí | Optimización por gradiente sensible a escala |
@@ -32,13 +32,11 @@ En es cedigo se muestra el analisis de evasion de clientes usando mchine learnin
 Se aplica **`StandardScaler`** (media=0, std=1) solo para los modelos que lo requieren.
 
 
-### 🔍 Análisis Crítico de Modelos
-
+###  Análisis Crítico de Modelos
+el modelo mas confiable fue el random forest
 | Modelo | Exactitud | F1 | Overfitting? |
 |--------|-----------|----|--------------|
 | Regresión Logística | ~76% | ~77% | Underfitting leve – modelo demasiado simple para relaciones no lineales |
 | Random Forest | ~87% | ~88% | Sin overfitting evidente – buen balance train/test |
 
-**¿Cuál es mejor?** Random Forest supera en todas las métricas. Su capacidad de capturar interacciones no lineales (ej. `contract` × `tenure`) le da ventaja sobre la regresión logística en este dataset.
 
-**Recall en Random Forest (94.9%):** Detecta casi todos los clientes que van a cancelar. En el contexto de churn esto es crítico: es mejor generar algunas falsas alarmas que dejar escapar clientes en riesgo.
