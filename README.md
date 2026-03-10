@@ -27,6 +27,7 @@ from sklearn.metrics import (
 )
 
 from sklearn.utils import resample
+ ```
 
 ## 3.  📡 TelecomX – Predicción de Cancelación de Clientes (Churn)
 
