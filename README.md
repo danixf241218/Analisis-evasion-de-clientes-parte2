@@ -64,5 +64,4 @@ Se aplica **`StandardScaler`** (media=0, std=1) solo para los modelos que lo req
 ###  Análisis Crítico de Modelos
 Random Forest con F1-Score ~88% y Recall ~95% es el modelo más robusto para este problema. Se recomienda usar random forest por su capacidad de detectar la gran mayoría de clientes en riesgo antes de que cancelen, el modelo detecta casi 95 de cada 100 clientes que van a cancelar, lo que permite actuar antes de que se vayan.
 
-### Para ejecutar primero descargue el .csv de la carpeta de datos, luego el 
 
