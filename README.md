@@ -20,3 +20,13 @@ En es cedigo se muestra el analisis de evasion de clientes usando mchine learnin
 | 11 | Importancia de variables |
 
 
+##  Normalización / Estandarización
+
+| Modelo | Requiere normalización | Razón |
+|--------|----------------------|-------|
+| Regresión Logística | ✅ Sí | Optimización por gradiente sensible a escala |
+| KNN | ✅ Sí | Basado en distancias euclidianas |
+| Random Forest | ❌ No | Basado en particiones binarias de árboles |
+| Decision Tree | ❌ No | Invariante a transformaciones monotónicas |
+
+Se aplica **`StandardScaler`** (media=0, std=1) solo para los modelos que lo requieren.
